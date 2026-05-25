@@ -9,6 +9,34 @@ MEMORA is a premium personal memory assistant application with **semantic memory
 
 ---
 
+
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Signup Page
+![Signup Page](screenshots/signup.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Memory Page
+![Memory Page](screenshots/memory.png)
+
+### Reminders Page
+![Reminders Page](screenshots/remainders.png)
+
+### Email Notification
+![Email Notification](screenshots/email-notification.png)
+
+### Graph Page
+![Graph Page](screenshots/graph.png)
+
+### Settings Page
+![Settings Page](screenshots/settings.png)
+
+
 ## Project Structure
 
 ```
